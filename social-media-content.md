@@ -14,7 +14,7 @@
 👇
 ```
 
-*(Enlace en la bio: https://wa.me/44XXXXXXXXX)*
+*(Enlace en la bio: https://wa.me/447542496677)*
 
 ### POST #1 — LANZAMIENTO 🚀 (Cuadrícula, foto de uñas)
 

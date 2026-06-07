@@ -38,7 +38,7 @@ create_qr(
     "/home/ubuntu/hermes-betty/daisy-beauty-wandsworth/images/qr-website.png"
 )
 
-# QR 2: WhatsApp (placeholder number)
+# QR 2: WhatsApp booking (pre-filled message)
 create_qr(
     "https://wa.me/447542496677?text=Hi%20Daisy!%20I%20want%20to%20book%20a%20nail%20appointment%20%F0%9F%92%85",
     "/home/ubuntu/hermes-betty/daisy-beauty-wandsworth/images/qr-whatsapp.png"
